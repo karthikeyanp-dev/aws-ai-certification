@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-darkest: #0f1923;
+  --bg-darker: #1a2332;
+  --bg-dark: #232F3E;
+  --accent: #FF9900;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-darkest);
+  color: #e1e5eb;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-darker);
+}
+::-webkit-scrollbar-thumb {
+  background: #3d4f63;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4a6079;
+}
+
+/* Code blocks */
+pre {
+  background: #0d1117 !important;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 1rem;
+  overflow-x: auto;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+code {
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 0.85em;
+}
+
+:not(pre) > code {
+  background: #1a2332;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #FF9900;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th {
+  background: #232F3E;
+  color: #FF9900;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 2px solid #FF9900;
+  font-weight: 600;
+}
+
+td {
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid #2d3d50;
+}
+
+tr:hover td {
+  background: #1e2d3d;
+}
+
+/* Links */
+a {
+  color: #FF9900;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: #ffb84d;
+  text-decoration: underline;
+}
+
+/* Markdown-like headings */
+h1 { font-size: 2rem; font-weight: 700; color: #fff; margin: 0 0 1rem 0; }
+h2 { font-size: 1.5rem; font-weight: 600; color: #fff; margin: 2rem 0 1rem 0; }
+h3 { font-size: 1.25rem; font-weight: 600; color: #fff; margin: 1.5rem 0 0.75rem 0; }
+h4 { font-size: 1.1rem; font-weight: 600; color: #c5cbd3; margin: 1.25rem 0 0.5rem 0; }
+
+/* Checkbox styling */
+input[type="checkbox"] {
+  accent-color: #FF9900;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
